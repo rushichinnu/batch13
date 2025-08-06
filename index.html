@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HeyDevops Prime Batch 12 - DevOps/SRE Course</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Background Elements -->
+    <div class="bg-elements">
+      <div class="floating-shape shape-1"></div>
+      <div class="floating-shape shape-2"></div>
+      <div class="floating-shape shape-3"></div>
+      <div class="floating-shape shape-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="brand-logo">
+          <img
+            src="https://heydevops.in/img/heydevops-logo.png"
+            alt="HeyDevops Logo"
+            class="brand-logo-img"
+          />
+        </a>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="#home" class="nav-link active">
+            Home
+            <div class="nav-underline"></div>
+          </a>
+          <a href="#placement" class="nav-link">
+            Placements
+            <div class="nav-underline"></div>
+          </a>
+          <a href="#content" class="nav-link">
+            Course Content
+            <div class="nav-underline"></div>
+          </a>
+          <a href="#lab" class="nav-link">
+            DevOps Lab
+            <div class="nav-underline"></div>
+          </a>
+          <a href="#companies" class="nav-link">
+            Companies
+            <div class="nav-underline"></div>
+          </a>
+          <button class="login-btn">
+            <span>Login</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="mobile-toggle" id="mobile-toggle">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Promotional Banner -->
+    <div class="promo-banner">
+      <div class="promo-content">
+        <i class="promo-icon fas fa-fire"></i>
+        <div class="promo-text">
+          <strong>Prime Batch 13 is now LIVE.</strong>
+          Use code <span class="promo-code">HEYDEVOPS</span> to avail up to 70%
+          off
+        </div>
+        <div class="promo-close">
+          <i class="fas fa-times"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="gradient-overlay"></div>
+        <div class="particle-container">
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+        </div>
+      </div>
+
+      <div class="hero-container">
+        <div class="hero-content">
+          <!-- Hero Left -->
+          <div class="hero-left">
+            <div class="premium-badge" data-aos="fade-up">
+              <div class="badge-icon">
+                <i class="fas fa-crown"></i>
+              </div>
+              <span>Premium Course</span>
+              <div class="badge-glow"></div>
+            </div>
+
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+              <span class="title-line">PRIME13</span>
+              <span class="title-line highlight-gradient">DevOps/SRE/AI</span>
+              <span class="title-line">Job Ready Course</span>
+            </h1>
+
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+              From Basics to Advanced
+            </p>
+
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+              Master the latest DevOps technologies with hands-on projects, live
+              mentorship, and industry-standard practices. Transform your career
+              with comprehensive training from basics to advanced concepts.
+            </p>
+
+            <div class="hero-features" data-aos="fade-up" data-aos-delay="400">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-video"></i>
+                </div>
+                <span>Live Classes</span>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-question-circle"></i>
+                </div>
+                <span>Doubt Sessions</span>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-project-diagram"></i>
+                </div>
+                <span>Real Projects</span>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-play-circle"></i>
+                </div>
+                <span>Recordings</span>
+              </div>
+            </div>
+
+            <div
+              class="cloud-providers"
+              data-aos="fade-up"
+              data-aos-delay="500"
+            >
+              <div class="provider-item">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg"
+                  alt="AWS"
+                />
+              </div>
+              <div class="provider-item">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg"
+                  alt="Azure"
+                />
+              </div>
+              <span class="provider-text">Cloud Platforms Included</span>
+            </div>
+          </div>
+
+          <!-- Hero Right - NEW OPTIMIZED COURSE CARD -->
+          <div class="hero-right" data-aos="fade-left" data-aos-delay="300">
+            <div class="course-card-container">
+              <!-- Top Banner Section -->
+              <div class="card-banner">
+                <img
+                  src="https://heydevops.in/img/batch-12-course-banner.webp"
+                  alt="Course Banner"
+                  class="banner-image"
+                />
+                <div class="banner-overlay">
+                  <div class="batch-header">
+                    <div class="batch-info">
+                      <h3>BATCH 13</h3>
+                      <p>DEVOPS JOB READY</p>
+                    </div>
+                    <div class="live-badge">
+                      <div class="live-dot"></div>
+                      <span>LIVE</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card Content -->
+              <div class="card-content">
+                <!-- Pricing Section -->
+                <div class="pricing-section">
+                  <div class="price-main">
+                    <span class="current-price">₹4,999</span>
+                    <span class="original-price">₹12,999</span>
+                  </div>
+                  <div class="discount-badge">70% OFF</div>
+                </div>
+
+                <!-- Countdown Timer -->
+                <div class="countdown-section">
+                  <p class="countdown-label">Offer ends in:</p>
+                  <div class="countdown-timer">
+                    <div class="timer-box">
+                      <span class="timer-number" id="days">00</span>
+                      <small class="timer-label">DAYS</small>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-box">
+                      <span class="timer-number" id="hours">23</span>
+                      <small class="timer-label">HOURS</small>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-box">
+                      <span class="timer-number" id="minutes">48</span>
+                      <small class="timer-label">MINS</small>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-box">
+                      <span class="timer-number" id="seconds">09</span>
+                      <small class="timer-label">SECS</small>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- CTA Button -->
+                <button class="cta-button">
+                  <div class="button-content">
+                    <i class="fas fa-rocket"></i>
+                    <span>Book Your Seat Now</span>
+                  </div>
+                  <div class="button-overlay"></div>
+                </button>
+
+                <!-- Course Highlights -->
+                <div class="course-highlights">
+                  <div class="highlight-item">
+                    <i class="fas fa-code"></i>
+                    <span class="highlight-number">14</span>
+                    <span class="highlight-label">Projects</span>
+                  </div>
+                  <div class="highlight-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span class="highlight-number">2</span>
+                    <span class="highlight-label">Months</span>
+                  </div>
+                  <div class="highlight-item">
+                    <i class="fas fa-infinity"></i>
+                    <span class="highlight-number">2 Years</span>
+                    <span class="highlight-label">Access</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="stats-container">
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-number" data-count="15000">0</div>
+            <div class="stat-plus">+</div>
+          </div>
+          <div class="stat-label">Satisfied learners</div>
+        </div>
+
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+          <div class="stat-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="rating-content">
+            <div class="rating-number">5.0</div>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="rating-count">(12,323 ratings)</div>
+          </div>
+        </div>
+
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+          <div class="stat-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="stat-content">
+            <div class="stat-number" data-count="40">0</div>
+            <div class="stat-plus">+ LPA</div>
+          </div>
+          <div class="stat-label">Highest package</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Course Content Timeline -->
+    <section class="course-content-section" id="content">
+      <div class="course-features" data-aos="fade-up" data-aos-delay="1000">
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-calendar-alt"></i>
+            </div>
+            <h4>Project Classes Start Date</h4>
+            <p class="feature-highlight">05th July 2025</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h4>Live Classes Schedule</h4>
+            <p>Every weekend 9AM to 11:30 AM IST</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-video"></i>
+            </div>
+            <h4>Total Live Sessions</h4>
+            <p class="feature-highlight">60+ hours</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-question-circle"></i>
+            </div>
+            <h4>Doubt Solving</h4>
+            <p>Every Wednesday 8PM to 9PM IST</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-download"></i>
+            </div>
+            <h4>Resources</h4>
+            <p class="feature-highlight">30+ downloadable resources</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-tasks"></i>
+            </div>
+            <h4>Weekly Assignments</h4>
+            <p>30+ new assignments every week</p>
+          </div>
+        </div>
+      </div>
+      <!-- Course Content Section - Accordion Style -->
+<section class="course-content-section1">
+    <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Complete Course Content</h2>
+            <p>Week-by-week curriculum designed for industry readiness</p>
+        </div>
+
+        <div class="course-accordion" data-aos="fade-up" data-aos-delay="200">
+            <!-- Week 1 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">01</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>DevOps / SRE Fundamentals</h4>
+                            <p>Introduction to DevOps culture, practices, and SRE principles</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Understanding the complete DevOps lifecycle and toolchain overview. Learn about continuous integration, continuous deployment, and site reliability engineering principles.</p>
+                        <div class="week-tags">
+                            <span class="tag">DevOps Culture</span>
+                            <span class="tag">SRE Principles</span>
+                            <span class="tag">Lifecycle</span>
+                            <span class="tag">Toolchain</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 2 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">02</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>CI/CD Flow with Project</h4>
+                            <p>Hands-on implementation of complete CI/CD pipelines</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Real-world projects using Jenkins and Git workflows. Master the art of automated testing, deployment strategies, and pipeline optimization.</p>
+                        <div class="week-tags">
+                            <span class="tag">Jenkins</span>
+                            <span class="tag">Git Workflows</span>
+                            <span class="tag">Automation</span>
+                            <span class="tag">Pipeline</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 3 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">03</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Docker and Kubernetes Real Time Scenarios</h4>
+                            <p>Containerization with Docker and orchestration with Kubernetes</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Real-world deployment scenarios and best practices. Learn container management, scaling, and production-ready deployments.</p>
+                        <div class="week-tags">
+                            <span class="tag">Docker</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">Containerization</span>
+                            <span class="tag">Orchestration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 4 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">04</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Python Basics to Advanced</h4>
+                            <p>Python programming for DevOps automation and scripting</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Infrastructure management and advanced Python concepts for DevOps. Master automation scripts, API integrations, and infrastructure as code.</p>
+                        <div class="week-tags">
+                            <span class="tag">Python Scripting</span>
+                            <span class="tag">Automation</span>
+                            <span class="tag">APIs</span>
+                            <span class="tag">Infrastructure</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 5 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">05</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Kubernetes Advanced [PART 2]</h4>
+                            <p>Advanced Kubernetes concepts and production deployments</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>RBAC, security, monitoring, and production-ready deployments. Deep dive into cluster management, networking, and troubleshooting.</p>
+                        <div class="week-tags">
+                            <span class="tag">RBAC</span>
+                            <span class="tag">Security</span>
+                            <span class="tag">Monitoring</span>
+                            <span class="tag">Production</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 6 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">06</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Terraform with AWS Architecture Creation</h4>
+                            <p>Infrastructure as Code with Terraform and AWS deployment</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Python Django framework deployment in AWS cloud environment. Master cloud architecture design and infrastructure automation.</p>
+                        <div class="week-tags">
+                            <span class="tag">Terraform</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">IaC</span>
+                            <span class="tag">Django</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 7 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">07</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Ansible & Red Hat Linux Administration</h4>
+                            <p>Configuration management and system administration</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Real-time scenarios with Ansible and comprehensive Red Hat Linux system administration. Master automation and server management.</p>
+                        <div class="week-tags">
+                            <span class="tag">Ansible</span>
+                            <span class="tag">Red Hat</span>
+                            <span class="tag">Linux Admin</span>
+                            <span class="tag">Configuration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 8 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">08</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Azure Infrastructure & Service Mesh</h4>
+                            <p>Azure infrastructure with Kubernetes service mesh implementation</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Azure infrastructure creation with Terraform. Kubernetes Istio, Kiali, and Jaeger for service mesh and observability.</p>
+                        <div class="week-tags">
+                            <span class="tag">Azure</span>
+                            <span class="tag">Istio</span>
+                            <span class="tag">Service Mesh</span>
+                            <span class="tag">Observability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 9 -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">09</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>LinkedIn Profile & Resume Building</h4>
+                            <p>Professional profile optimization and career guidance</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Resume building and career guidance for DevOps professionals. Learn personal branding and interview preparation strategies.</p>
+                        <div class="week-tags">
+                            <span class="tag">LinkedIn</span>
+                            <span class="tag">Resume</span>
+                            <span class="tag">Career Guidance</span>
+                            <span class="tag">Branding</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Projects -->
+             <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="week-info">
+                        <div class="week-badge">
+                            <span class="week-number">*</span>
+                        </div>
+                        <div class="week-content">
+                            <h4>Projects</h4>
+                            <p>14+ DevOps/SRE Real Time Projects</p>
+                        </div>
+                    </div>
+                    <div class="accordion-toggle">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+                <div class="accordion-body">
+                    <div class="week-details">
+                        <p>Real-world projects using Jenkins and Git workflows. Master the art of automated testing, deployment strategies, and pipeline optimization.</p>
+                        <div class="week-tags">
+                            <span class="tag">Jenkins DevSecOps CICD Pipeline</span>
+                            <span class="tag">Jenkins Pipeline with Monitoring</span>
+                            <span class="tag">Docker Advanced Project</span>
+                            <span class="tag">Kubernetes deployment on EKS + 3 tier Architecture with Microservice deployment and visualization on data transfer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+      </div>
+    </section>
+
+    <!-- What You'll Master Section -->
+    <section class="curriculum-section" id="curriculum">
+      <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+          <h2>What you'll master</h2>
+          <p>Industry-ready skills with hands-on experience</p>
+        </div>
+
+        <div class="curriculum-grid">
+          <div
+            class="curriculum-card"
+            data-aos="flip-left"
+            data-aos-delay="100"
+          >
+            <div class="card-icon">
+              <i class="fab fa-linux"></i>
+            </div>
+            <h4>Linux Fundamentals</h4>
+            <p>Networking & System Administration</p>
+            <div class="card-hover-effect"></div>
+          </div>
+
+          <div
+            class="curriculum-card"
+            data-aos="flip-left"
+            data-aos-delay="200"
+          >
+            <div class="card-icon">
+              <i class="fab fa-git-alt"></i>
+            </div>
+            <h4>Git Mastery</h4>
+            <p>Advanced Version Control</p>
+            <div class="card-hover-effect"></div>
+          </div>
+
+          <div
+            class="curriculum-card"
+            data-aos="flip-left"
+            data-aos-delay="300"
+          >
+            <div class="card-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h4>Jenkins CI/CD</h4>
+            <p>DevSecOps Pipeline Creation</p>
+            <div class="card-hover-effect"></div>
+          </div>
+
+          <div
+            class="curriculum-card"
+            data-aos="flip-left"
+            data-aos-delay="400"
+          >
+            <div class="card-icon">
+              <i class="fas fa-dharmachakra"></i>
+            </div>
+            <h4>Kubernetes</h4>
+            <p>Container Orchestration</p>
+            <div class="card-hover-effect"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+      <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+          <h2>14+ Real-World DevOps Projects</h2>
+          <p>Hands-on experience with industry-standard projects</p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="project-icon">
+              <i class="fab fa-aws"></i>
+            </div>
+            <h4>AWS Infrastructure Automation</h4>
+            <p>
+              Complete AWS infrastructure setup using Terraform and automated
+              deployment pipelines.
+            </p>
+          </div>
+
+          <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="project-icon">
+              <i class="fas fa-dharmachakra"></i>
+            </div>
+            <h4>Kubernetes Cluster Management</h4>
+            <p>
+              Production-ready Kubernetes cluster with monitoring, logging, and
+              security implementations.
+            </p>
+          </div>
+
+          <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="project-icon">
+              <i class="fas fa-infinity"></i>
+            </div>
+            <h4>Complete CI/CD Pipeline</h4>
+            <p>
+              End-to-end CI/CD pipeline with Jenkins, Docker, and automated
+              testing frameworks.
+            </p>
+          </div>
+
+          <div class="project-card" data-aos="zoom-in" data-aos-delay="400">
+            <div class="project-icon">
+              <i class="fab fa-docker"></i>
+            </div>
+            <h4>Microservices Architecture</h4>
+            <p>
+              Containerized microservices deployment with service mesh and
+              monitoring solutions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Job Guidance Section -->
+    <section class="job-guidance-section" id="placement">
+      <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Complete Job Guidance & Support</h2>
+          <p>From learning to landing your dream DevOps role</p>
+        </div>
+
+        <div class="guidance-content">
+          <div class="guidance-grid">
+            <div class="guidance-card" data-aos="flip-up" data-aos-delay="100">
+              <div class="guidance-icon">
+                <i class="fas fa-building"></i>
+              </div>
+              <h4>Top Company Placements</h4>
+              <div class="company-logos">
+                <div class="company-item">Infosys</div>
+                <div class="company-item">Walmart</div>
+                <div class="company-item">Verizon</div>
+                <div class="company-item">Amazon</div>
+                <div class="company-item">Microsoft</div>
+                <div class="company-item">SAP</div>
+              </div>
+            </div>
+
+            <div class="guidance-card" data-aos="flip-up" data-aos-delay="200">
+              <div class="guidance-icon">
+                <i class="fas fa-file-alt"></i>
+              </div>
+              <h4>Resume & Profile Building</h4>
+              <ul class="guidance-list">
+                <li>Sample Resume Templates</li>
+                <li>LinkedIn Profile Optimization</li>
+                <li>Project Roles & Responsibilities</li>
+                <li>Professional Portfolio Creation</li>
+              </ul>
+            </div>
+
+            <div class="guidance-card" data-aos="flip-up" data-aos-delay="300">
+              <div class="guidance-icon">
+                <i class="fas fa-question-circle"></i>
+              </div>
+              <h4>Interview Preparation</h4>
+              <ul class="guidance-list">
+                <li>400+ DevOps Interview Questions</li>
+                <li>Mock Interviews with Feedback</li>
+                <li>Technical Round Preparation</li>
+                <li>HR Round Guidelines</li>
+              </ul>
+            </div>
+
+            <div class="guidance-card" data-aos="flip-up" data-aos-delay="400">
+              <div class="guidance-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <h4>Job Search Support</h4>
+              <ul class="guidance-list">
+                <li>Job Portals Walkthrough</li>
+                <li>Current Market Analysis</li>
+                <li>Salary Negotiation Tips</li>
+                <li>Application Strategy</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="success-stats" data-aos="fade-up" data-aos-delay="500">
+            <div class="success-banner">
+              <div class="success-content">
+                <div class="success-number">40+ LPA</div>
+                <div class="success-text">Highest Package Achieved</div>
+              </div>
+              <div class="success-range">
+                <span class="range-item">50K+ Starting Packages</span>
+                <span class="range-separator">to</span>
+                <span class="range-item">90K+ Senior Roles</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="technologies-section" id="companies">
+      <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Technologies you'll master</h2>
+          <p>Industry-standard tools and platforms</p>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="tech-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg"
+                alt="AWS"
+              />
+            </div>
+            <span>AWS</span>
+          </div>
+          <div class="tech-item" data-aos="fade-up" data-aos-delay="150">
+            <div class="tech-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg"
+                alt="Azure"
+              />
+            </div>
+            <span>Azure</span>
+          </div>
+          <div class="tech-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="tech-logo">
+              <i class="fab fa-docker"></i>
+            </div>
+            <span>Docker</span>
+          </div>
+          <div class="tech-item" data-aos="fade-up" data-aos-delay="250">
+            <div class="tech-logo">
+              <i class="fas fa-dharmachakra"></i>
+            </div>
+            <span>Kubernetes</span>
+          </div>
+          <div class="tech-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="tech-logo">
+              <i class="fab fa-jenkins"></i>
+            </div>
+            <span>Jenkins</span>
+          </div>
+          <div class="tech-item" data-aos="fade-up" data-aos-delay="350">
+            <div class="tech-logo">
+              <i class="fas fa-server"></i>
+            </div>
+            <span>Terraform</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instructor Section -->
+    <section class="instructor-section" id="instructor">
+      <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Meet Your Instructor</h2>
+          <p>Learn from industry experts with real-world experience</p>
+        </div>
+
+        <div class="instructor-content">
+          <div
+            class="instructor-card"
+            data-aos="fade-right"
+            data-aos-delay="200"
+          >
+            <div class="instructor-image">
+              <img
+                src="https://heydevops.in/img/profile.webp"
+                alt="Praveen Singampalli"
+              />
+              <div class="instructor-badge">
+                <i class="fas fa-verified-check"></i>
+                <span>Verified Expert</span>
+              </div>
+            </div>
+
+            <div
+              class="instructor-details"
+              data-aos="fade-left"
+              data-aos-delay="300"
+            >
+              <h3>Praveen Singampalli</h3>
+              <p class="instructor-title">
+                DevOps and Cloud Engineer at one of the largest retail tech
+                industry
+              </p>
+
+              <div class="instructor-description">
+                <p>
+                  Hey! I am a YouTuber by passion and a teacher/mentor to the
+                  DevOps community. I love to see my community generating
+                  success results as I have trained more than
+                  <strong>15,000 DevOps professionals</strong> on various
+                  platforms like YouTube, LinkedIn, Upgrade etc.
+                </p>
+
+                <p>
+                  My mission is to help professionals like you to make sure you
+                  are also getting into your dream organizations.
+                </p>
+              </div>
+
+              <div class="instructor-achievements">
+                <div class="achievement-item">
+                  <div class="achievement-number">15K+</div>
+                  <div class="achievement-label">Students Trained</div>
+                </div>
+                <div class="achievement-item">
+                  <div class="achievement-number">5+</div>
+                  <div class="achievement-label">Years Experience</div>
+                </div>
+                <div class="achievement-item">
+                  <div class="achievement-number">100+</div>
+                  <div class="achievement-label">Success Stories</div>
+                </div>
+              </div>
+
+              <div class="companies-worked">
+                <h4>Students Placed at Top Companies:</h4>
+                <div class="company-grid">
+                  <div class="company-logo">
+                    <span>Informatica</span>
+                  </div>
+                  <div class="company-logo">
+                    <span>EPAM</span>
+                  </div>
+                  <div class="company-logo">
+                    <span>Amazon</span>
+                  </div>
+                  <div class="company-logo">
+                    <span>Paytm</span>
+                  </div>
+                  <div class="company-logo">
+                    <span>Microsoft</span>
+                  </div>
+                  <div class="company-logo">
+                    <span>SAP</span>
+                  </div>
+                  <div class="company-logo">
+                    <span>Walmart</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="instructor-social">
+                <a href="#" class="social-link">
+                  <i class="fab fa-youtube"></i>
+                  <span>YouTube Channel</span>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="fab fa-linkedin"></i>
+                  <span>LinkedIn Profile</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+      <div class="section-container">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Frequently Asked Questions</h2>
+          <p>Get answers to common questions about the course</p>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="faq-question">
+              <h4>
+                In which companies students got placed from your teachings?
+              </h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Our students have been successfully placed in top-tier companies
+                including Informatica, EPAM, Amazon, Paytm, Microsoft, SAP,
+                Walmart, Verizon, Infosys, TCS, and many other Fortune 500
+                companies. We maintain strong industry connections to help our
+                students land their dream roles.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="faq-question">
+              <h4>Will I get a job after this course?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                While we cannot guarantee a job, we provide comprehensive job
+                guidance, interview preparation, and placement support. Our
+                track record shows that dedicated students who complete all
+                projects and assignments have a very high success rate in
+                landing DevOps roles.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="faq-question">
+              <h4>Is there any project training in the course?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes! The course includes 14+ real-world DevOps/SRE projects
+                covering AWS, Azure, Kubernetes, CI/CD pipelines, Infrastructure
+                as Code, and more. Each project is designed to simulate real
+                industry scenarios.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+            <div class="faq-question">
+              <h4>What's the highest package your students got?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Our students have achieved packages ranging from 50K to 90K+
+                monthly, with the highest package being 40+ LPA. The package
+                depends on your skills, experience, and the company you join.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+            <div class="faq-question">
+              <h4>Is 2 months sufficient to get a DevOps job?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                2 months is sufficient to learn the fundamentals and get
+                hands-on experience. However, continuous practice and learning
+                are essential. We provide 2 years of access to support your
+                ongoing journey.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
+            <div class="faq-question">
+              <h4>Can freshers enroll in this course?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Absolutely! This course is designed for both beginners and
+                working professionals. We start from basics and gradually move
+                to advanced concepts, making it perfect for freshers to start
+                their DevOps career.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="700">
+            <div class="faq-question">
+              <h4>Will I also get recordings?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes! All live classes are recorded and made available to
+                students. You can access these recordings anytime during your
+                2-year access period for revision and reference.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="800">
+            <div class="faq-question">
+              <h4>Will I receive a certificate for this course?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes! Upon successful completion of the course, you will receive
+                a certificate of completion from HeyDevops that you can add to
+                your LinkedIn profile and resume.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="900">
+            <div class="faq-question">
+              <h4>What is the language of the course?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                The course is conducted in English with Hindi explanations when
+                needed. All materials and resources are provided in English to
+                ensure industry-standard communication skills.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="1000">
+            <div class="faq-question">
+              <h4>What do you mean by community support?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                You'll get access to our exclusive DevOps community where you
+                can interact with fellow students, share knowledge, get help
+                with doubts, and network with industry professionals.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="1100">
+            <div class="faq-question">
+              <h4>How do I start my course after payment?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                After payment confirmation, you'll receive login credentials and
+                access to our learning platform within 24 hours. You'll also get
+                the schedule for upcoming live classes and access to all course
+                materials.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="1200">
+            <div class="faq-question">
+              <h4>How can I reach out for doubts or feedback?</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                You can reach out through our dedicated doubt-solving sessions
+                every Wednesday, community forums, direct messages, or email
+                support. We're always here to help!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificate Section -->
+    <section class="certificate-section">
+      <div class="section-container">
+        <div class="certificate-content" data-aos="fade-up">
+          <div class="certificate-left">
+            <h2>Get Certified from HeyDevops</h2>
+            <p>
+              Upon successful completion of this course, we will provide the
+              course completion certificate that you can showcase on your
+              professional profiles.
+            </p>
+
+            <div class="certificate-features">
+              <div class="cert-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>Industry Recognized Certificate</span>
+              </div>
+              <div class="cert-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>LinkedIn Profile Ready</span>
+              </div>
+              <div class="cert-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>Resume Enhancement</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="certificate-right">
+            <div class="certificate-image-container">
+              <img
+                src="https://heydevops.in/img/certificate.webp"
+                alt="HeyDevops Certificate"
+                class="certificate-image"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section">
+      <div class="cta-bg">
+        <div class="cta-particles"></div>
+      </div>
+      <div class="cta-container">
+        <div class="cta-content" data-aos="fade-up">
+          <h2>Hurry up, Only Limited seats available!</h2>
+          <h3>Become DevOps Engineer In The Top Product Based Companies</h3>
+          <p class="cta-highlight">
+            Highest Package in the previous batch was 40L+
+          </p>
+          <button class="cta-large-button">
+            <span>Enroll Now - Limited Seats!</span>
+            <i class="fas fa-rocket"></i>
+            <div class="button-glow"></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
